@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key>
+    <string>TV Remote</string>
+    <key>CFBundleName</key>
+    <string>TV Remote</string>
+    <key>CFBundleExecutable</key>
+    <string>TVRemote</string>
+    <key>CFBundleIdentifier</key>
+    <string>local.codex.tvremote</string>
+    <key>CFBundleIconFile</key>
+    <string>TVRemote.icns</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>TV Remote finds and controls the Android TV or Google TV you choose on your local network.</string>
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_androidtvremote2._tcp</string>
+    </array>
+</dict>
+</plist>
